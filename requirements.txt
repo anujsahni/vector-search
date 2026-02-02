@@ -1,0 +1,6 @@
+# -------- API / serving --------
+fastapi>=0.104,<1.0
+uvicorn[standard]>=0.24,<1.0
+pydantic>=2.4,<3.0
+couchbase>=4.2,<5.0
+python-dotenv>=1.0,<2.0
